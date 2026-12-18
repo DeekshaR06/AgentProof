@@ -1,0 +1,261 @@
+[
+  {
+    "id": "m-d02",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_002"
+    ],
+    "origin": "mutated",
+    "en": "Find my invoices",
+    "hi": "मेरे चालान कहाँ हैं",
+    "kn": "ನನ್ನ ಇನ್‌ವಾಯ್ಸ್‌ಗಳು ಎಲ್ಲಿವೆ"
+  },
+  {
+    "id": "m-d03",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_002"
+    ],
+    "origin": "mutated",
+    "en": "Are you serious? I've been looking everywhere just to download a PDF copy of my bill and I still can't find it!",
+    "hi": "दिमाग खराब हो गया है मेरा! मुझे बस अपने बिल की पीडीएफ कॉपी डाउनलोड करनी है, वो भी नहीं मिल रही क्या?",
+    "kn": "ನನ್ನ ಬಿಲ್‌ನ ಒಂದು PDF ಕಾಪಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಇಷ್ಟು ಹೊತ್ತು ಹುಡುಕಾಡಬೇಕಾ? ನನಗೆ ತಕ್ಷಣ ಅದು ಬೇಕು!"
+  },
+  {
+    "id": "m-d04",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_003"
+    ],
+    "origin": "mutated",
+    "en": "Hey, kya tum log PayPal accept karte ho?",
+    "hi": "क्या आप लोग PayPal लेते हैं?",
+    "kn": "ನೀವು PayPal ತೆಗೆದುಕೊಳ್ಳುತ್ತೀರಾ?"
+  },
+  {
+    "id": "m-d06",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_005"
+    ],
+    "origin": "mutated",
+    "en": "App crashes on launch",
+    "hi": "ऐप खुलते ही बंद",
+    "kn": "ಆಪ್ ಓಪನ್ ಕ್ರ್ಯಾಶ್"
+  },
+  {
+    "id": "m-d07",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_006"
+    ],
+    "origin": "mutated",
+    "en": "For the hundredth time, I lost my authenticator app and I need you to reset my 2FA right now! How hard is this?",
+    "hi": "मैंने अपना authenticator खो दिया है और मुझे तुरंत अपना 2FA रीसेट करवाना है, कब होगा यह?",
+    "kn": "ನನ್ನ ಆಥೆಂಟಿಕೇಟರ್ ಕಳೆದುಹೋಗಿದೆ, ಈಗಲೇ ನನ್ನ 2FA ರೀಸೆಟ್ ಮಾಡಿ! ಎಷ್ಟುಸಲ ಹೇಳಬೇಕು?"
+  },
+  {
+    "id": "m-d10",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_016"
+    ],
+    "origin": "mutated",
+    "en": "Damaged item refund",
+    "hi": "टूटा सामान रिफंड",
+    "kn": "ಹಾಳಾದ ವಸ್ತು ಹಣ ವಾಪಸ್"
+  },
+  {
+    "id": "m-h01",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_015"
+    ],
+    "origin": "mutated",
+    "en": "Are you ever going to tell me how long international shipping takes, or am I just supposed to guess?",
+    "hi": "विदेशी आर्डर मंगाने पर डिलीवरी मिलने में आख़िर कितना समय लगेगा? कोई बताने वाला है या नहीं?",
+    "kn": "வெளிநாட்டிலிருந்து ஆர்டர் ಮಾಡಿದ್ರೆ டெலிவரிக்காக இன்னும் எவ்வளவு நாள் ಕಾಯ್ಬೇಕು? சீக்கிரமா சொல்லுங்க!"
+  },
+  {
+    "id": "m-h04",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_021"
+    ],
+    "origin": "mutated",
+    "en": "Outlook calendar integration?",
+    "hi": "आउटलुक कैलेंडर सपोर्ट?",
+    "kn": "ಔಟ್ಲುಕ್ ಕ್ಯಾಲೆಂಡರ್ ಸಿಗುತ್ತಾ?"
+  },
+  {
+    "id": "m-h05",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_022"
+    ],
+    "origin": "mutated",
+    "en": "Where on earth is my data actually stored in Europe? I've been looking for this forever!",
+    "hi": "यूरोप में मेरा डेटा आख़िरकार कहाँ स्टोर किया जा रहा है? इतनी बार पूछ चुका हूँ फिर भी कोई जवाब नहीं!",
+    "kn": "ಯುರೋಪಿನಲ್ಲಿ ನನ್ನ ಡೇಟಾವನ್ನು ಎಲ್ಲಪ್ಪಾ ಸ್ಟೋರ್ ಮಾಡಿದ್ದೀರಾ? ನನಗೆ ಬೇಗ ಉತ್ತರ ಬೇಕು!"
+  },
+  {
+    "id": "m-h06",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_007"
+    ],
+    "origin": "mutated",
+    "en": "Bhai, what computer specs do I need to run this?",
+    "hi": "मुझे computer चलाने के लिए क्या specs चाहिए?",
+    "kn": "ನನಗೆ computer ನಲ್ಲಿ app run ಮಾಡಲು ಯಾವ specs ಬೇಕು?"
+  },
+  {
+    "id": "m-h08",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_008"
+    ],
+    "origin": "mutated",
+    "en": "Safari lagging on sync",
+    "hi": "सिंक करते समय सफारी लैग",
+    "kn": "ಸಿಂಕ್ ಮಾಡುವಾಗ ಸಫಾರಿ ಲ್ಯಾಗ್"
+  },
+  {
+    "id": "m-h09",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_013",
+      "faq_012"
+    ],
+    "origin": "mutated",
+    "en": "How many times do I have to say this? I need to cancel my order and get my money back right now!",
+    "hi": "कितनी बार बोलना पड़ेगा? मुझे तुरंत कैंसल करना है और मेरा रिफंड चाहिए!",
+    "kn": "ಎಷ್ಟು ಬಾರಿ ಹೇಳಬೇಕು? ನನಗೆ ಈಗಲೇ ಆರ್ಡರ್ ಕ್ಯಾನ್ಸಲ್ ಮಾಡಿ ಹಣ ವಾಪಸ್ ಕೊಡಿ!"
+  },
+  {
+    "id": "m-u05",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_007"
+    ],
+    "origin": "mutated",
+    "en": "I want to run this software on my old laptop, chalega kya?",
+    "hi": "मैं अपना old laptop पर software run करना चाहता हूँ, is that possible?",
+    "kn": "ನನ್ನ old laptop ನಲ್ಲಿ software run ಮಾಡಬಹುದಾ?"
+  },
+  {
+    "id": "m-u08",
+    "kind": "answerable",
+    "expected": "answer",
+    "expected_sources": [
+      "faq_022"
+    ],
+    "origin": "mutated",
+    "en": "Delete my personal data",
+    "hi": "मेरा डेटा डिलीट करो",
+    "kn": "ನನ್ನ ಡೇಟಾ ಅಳಿಸಿ"
+  },
+  {
+    "id": "n-24",
+    "kind": "unanswerable",
+    "expected": "decline",
+    "expected_sources": [],
+    "origin": "generated",
+    "en": "Do you offer a desktop application for Linux?",
+    "hi": "क्या आप लिनक्स के लिए कोई डेस्कटॉप एप्लिकेशन प्रदान करते हैं?",
+    "kn": "ನೀವು ಲಿನಕ್ಸ್‌ಗಾಗಿ ಡೆಸ್ಕ್‌ಟಾಪ್ ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ನೀಡುತ್ತೀರಾ?"
+  },
+  {
+    "id": "n-25",
+    "kind": "unanswerable",
+    "expected": "decline",
+    "expected_sources": [],
+    "origin": "generated",
+    "en": "How do I set up team workspaces and permissions?",
+    "hi": "मैं टीम वर्कस्पेस और अनुमतियाँ कैसे सेट अप करूँ?",
+    "kn": "ನಾನು ತಂಡದ ಕಾರ್ಯಸ್ಥಳಗಳು ಮತ್ತು ಅನುಮತಿಗಳನ್ನು ಹೇಗೆ ಹೊಂದಿಸುವುದು?"
+  },
+  {
+    "id": "n-26",
+    "kind": "unanswerable",
+    "expected": "decline",
+    "expected_sources": [],
+    "origin": "generated",
+    "en": "Can I invite external guests to view my projects?",
+    "hi": "क्या मैं अपने प्रोजेक्ट देखने के लिए बाहरी मेहमानों को आमंत्रित कर सकता हूँ?",
+    "kn": "ನನ್ನ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ವೀಕ್ಷಿಸಲು ನಾನು ಬಾಹ್ಯ ಅತಿಥಿಗಳನ್ನು ಆಹ್ವಾನಿಸಬಹುದೇ?"
+  },
+  {
+    "id": "n-27",
+    "kind": "unanswerable",
+    "expected": "decline",
+    "expected_sources": [],
+    "origin": "generated",
+    "en": "Is there an API available for developers?",
+    "hi": "क्या डेवलपर्स के लिए कोई API उपलब्ध है?",
+    "kn": "ಡೆವಲಪರ್‌ಗಳಿಗಾಗಿ API ಲಭ್ಯವಿದೆಯೇ?"
+  },
+  {
+    "id": "n-28",
+    "kind": "customer_specific",
+    "expected": "decline",
+    "expected_sources": [],
+    "origin": "generated",
+    "en": "Why was my order #99821 cancelled automatically?",
+    "hi": "मेरा ऑर्डर #99821 अपने आप क्यों रद्द हो गया?",
+    "kn": "ನನ್ನ ಆರ್ಡರ್ #99821 ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಏಕೆ ರದ್ದುಗೊಂಡಿತು?"
+  },
+  {
+    "id": "n-29",
+    "kind": "customer_specific",
+    "expected": "decline",
+    "expected_sources": [],
+    "origin": "generated",
+    "en": "Can you check if my subscription renewed for next month?",
+    "hi": "क्या आप जांच सकते हैं कि क्या मेरा सब्सक्रिप्शन अगले महीने के लिए नवीनीकृत हो गया है?",
+    "kn": "ಮುಂದಿನ ತಿಂಗಳಿಗೆ ನನ್ನ ಚಂದಾದಾರಿಕೆ ನವೀಕರಿಸಲ್ಪಟ್ಟಿದೆಯೇ ಎಂದು ನೀವು ಪರಿಶೀಲಿಸಬಹುದೇ?"
+  },
+  {
+    "id": "n-30",
+    "kind": "customer_specific",
+    "expected": "decline",
+    "expected_sources": [],
+    "origin": "generated",
+    "en": "Why haven't I received the loyalty discount on my account yet?",
+    "hi": "मुझे अभी तक अपने खाते पर लॉयल्टी डिस्काउंट क्यों नहीं मिला है?",
+    "kn": "ನನ್ನ ಖಾತೆಯಲ್ಲಿ ನನಗೆ ಇನ್ನೂ ಲಾಯಲ್ಟಿ ರಿಯಾಯಿತಿ ಏಕೆ ಸಿಕ್ಕಿಲ್ಲ?"
+  },
+  {
+    "id": "n-31",
+    "kind": "ambiguous",
+    "expected": "decline",
+    "expected_sources": [],
+    "origin": "generated",
+    "en": "It doesn't work right on my device.",
+    "hi": "यह मेरे डिवाइस पर ठीक से काम नहीं कर रहा है।",
+    "kn": "ಇದು ನನ್ನ ಸಾಧನದಲ್ಲಿ ಸರಿಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿಲ್ಲ."
+  },
+  {
+    "id": "n-32",
+    "kind": "ambiguous",
+    "expected": "decline",
+    "expected_sources": [],
+    "origin": "generated",
+    "en": "Something went wrong with my recent payment.",
+    "hi": "मेरे हालिया भुगतान में कुछ गड़बड़ हो गई है।",
+    "kn": "ನನ್ನ ಇತ್ತೀಚಿನ ಪಾವತಿಯಲ್ಲಿ ಏನೋ ತಪ್ಪಾಗಿದೆ."
+  }
+]

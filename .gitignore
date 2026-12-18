@@ -1,0 +1,8 @@
+.env
+*.db
+results/
+__pycache__/
+.venv/
+.pytest_cache/
+.streamlit/secrets.toml
+*.zip

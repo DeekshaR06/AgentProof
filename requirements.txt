@@ -1,0 +1,6 @@
+google-genai>=3.0
+langgraph>=1.0
+streamlit>=1.50
+pandas>=2.0
+requests>=2.30
+pytest>=8.0
